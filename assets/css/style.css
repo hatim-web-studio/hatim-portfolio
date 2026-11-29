@@ -1,0 +1,298 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d18;
+    color: #f5f7ff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #1c2638;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo span,
+.hero h1 span {
+    color: #3685ff;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #aab5c8;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #3685ff;
+}
+
+.nav-button,
+.primary-button {
+    background: #2878ee;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.hero {
+    min-height: 620px;
+    padding: 100px 8%;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.eyebrow,
+.section-label {
+    color: #438dff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.12;
+    margin: 25px 0;
+}
+
+.description {
+    max-width: 520px;
+    color: #aab5c8;
+    font-size: 17px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.secondary-button {
+    border: 1px solid #34445d;
+    padding: 13px 22px;
+    border-radius: 7px;
+}
+
+.technologies {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    color: #91a0b8;
+    font-size: 13px;
+    margin-top: 40px;
+}
+
+.hero-card {
+    padding: 35px;
+    min-height: 350px;
+    background: linear-gradient(145deg, #172a48, #101827);
+    border: 1px solid #29466d;
+    border-radius: 18px;
+    box-shadow: 0 20px 70px #0008;
+}
+
+.card-top,
+.card-footer {
+    color: #90a6c7;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.code-icon {
+    font-size: 75px;
+    color: #3685ff;
+    margin: 45px 0 15px;
+    font-weight: bold;
+}
+
+.hero-card h2 {
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+.hero-card p {
+    color: #9aabc4;
+    margin: 15px 0;
+}
+
+.card-line {
+    height: 1px;
+    background: #354965;
+    margin: 25px 0;
+}
+
+.services,
+.projects,
+.about,
+.contact {
+    padding: 90px 8%;
+}
+
+.services h2,
+.projects h2,
+.about h2,
+.contact h2 {
+    font-size: 36px;
+    margin: 15px 0 35px;
+}
+
+.service-grid,
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service,
+.project {
+    padding: 28px;
+    background: #101827;
+    border: 1px solid #26364e;
+    border-radius: 12px;
+}
+
+.service span,
+.project span {
+    color: #438dff;
+    font-size: 12px;
+}
+
+.service h3,
+.project h3 {
+    margin: 18px 0 10px;
+}
+
+.service p,
+.project p,
+.about p,
+.contact p {
+    color: #aab5c8;
+}
+
+.projects > p:not(.section-label) {
+    color: #aab5c8;
+    margin-bottom: 25px;
+}
+
+.about {
+    background: #0d1422;
+}
+
+.about h2,
+.about p {
+    max-width: 650px;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact .primary-button {
+    margin-top: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #26364e;
+    color: #8997ad;
+    font-size: 13px;
+}
+
+@media (max-width: 850px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 70px;
+    }
+
+    .service-grid,
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .navbar {
+        padding: 0 5%;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-button {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+
+    .services,
+    .projects,
+    .about,
+    .contact {
+        padding: 65px 6%;
+    }
+}
+
+.project {
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project:hover {
+    transform: translateY(-7px);
+    border-color: #3685ff;
+}
+
+.project img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 22px;
+    display: block;
+}
+
+.project small {
+    display: block;
+    color: #438dff;
+    margin-top: 18px;
+}
