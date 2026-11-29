@@ -11,3 +11,22 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
         }
     });
 });
+
+const languageButton = document.getElementById("language-toggle");
+
+let currentLanguage = "en";
+
+function changeLanguage() {
+    currentLanguage = currentLanguage === "en" ? "fr" : "en";
+
+    document.documentElement.lang = currentLanguage;
+
+    document.querySelectorAll("[data-en]").forEach(element => {
+        element.textContent = element.dataset[currentLanguage];
+    });
+
+    languageButton.textContent =
+        currentLanguage === "en" ? "FR" : "EN";
+}
+
+languageButton.addEventListener("click", changeLanguage);

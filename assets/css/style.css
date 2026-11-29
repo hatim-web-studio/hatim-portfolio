@@ -296,3 +296,18 @@ footer {
     color: #438dff;
     margin-top: 18px;
 }
+.language-button {
+    background: transparent;
+    color: #3685ff;
+    border: 1px solid #3685ff;
+    padding: 10px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.language-button:hover {
+    background: #2878ee;
+    color: white;
+}
